@@ -1,0 +1,35 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.square {
+  width: 80px;
+  height: 80px;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.square.active {
+  background: red;
+}
+table {
+  margin: auto;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 8px 15px;
+}
